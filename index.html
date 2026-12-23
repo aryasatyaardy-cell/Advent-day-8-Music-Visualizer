@@ -7,21 +7,27 @@
     <title>Music Visualizer</title>
 
     <link rel="stylesheet" href="style.css">
-    
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fontdiner+Swanky&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
+    <div class="Control">
+        <input type="file" id="MusicFile" accept="audio/*" placeholder="Music title">
+        <audio id="AudioOutput" controls></audio>
+    </div>
+
+    <div class="FakeMusicVisualizer">
+        <canvas id="MusicVisualizerTopLeft" height="1080" ; width="1920" ;></canvas>
+    </div>
+
+
+
 
     <script src="script.js" defer></script>
-    
-    <input type="file" id="MusicFile" accept="audio/*" placeholder="Music title">
-
-    <audio id="Audio" controls></audio>
-
-    <canvas id="MusicVisualizer">
-        <h1>test</h1>
-    </canvas>
-
 </body>
 
 </html>
