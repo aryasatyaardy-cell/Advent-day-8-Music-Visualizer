@@ -4,3 +4,6 @@ This is my first time messing with JS stylisiation thing so it looks worse than 
 A music visualizer website that you can upload your audio file and hit play!
 
 No data will be collected from this site as this is a static web :D
+
+
+Try it [here](https://aryasatyaardy-cell.github.io/Advent-day-8-Music-Visualizer/)
