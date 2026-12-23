@@ -16,4 +16,4 @@ No data will be collected from this site as this is a static web :D
 
 5. Stare at my amazing audio visualizer!
 
-![Uploading image.png…]()
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7c241db6-a715-4fe9-9b94-7ed1be455eb7" />
